@@ -36,7 +36,6 @@ Imports:
     sjmisc, 
     ape, 
     rentrez, 
-    reutils, 
     ggnewscale, 
     GGally, 
     ggtree, 

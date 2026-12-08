@@ -63,7 +63,7 @@ Genbank_organizer <- function(gb_dir = NULL, save_output = FALSE) {
 
     #contig definition
     for(i in 1:nrow(contig_length)){
-      assign(paste("contig",i,"definition",sep="_"), get(paste("contig",i,sep="_"))[grep("DEFINITION",get(paste("contig",i,sep="_"))[,1], value="TURE"),])
+      assign(paste("contig",i,"definition",sep="_"), get(paste("contig",i,sep="_"))[grep("DEFINITION",get(paste("contig",i,sep="_"))[,1], value=FALSE),])
     }
     for(i in 1:nrow(contig_length)){
       assign(paste("contig",i,"definition",sep="_"), gsub("^DEFINITION  |\\.$","", get(paste("contig",i,"definition",sep="_"))))

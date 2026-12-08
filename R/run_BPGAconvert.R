@@ -130,6 +130,6 @@ run_BPGAconvert <- function(
 
   # Step 9: Save the final table (optional)
   output_filename <- paste0("Table. comparative genomics ", length(PanDB), ".xlsx")
-  xlsx::write.xlsx(casting_merge, output_filename, row.names = FALSE, col.names = TRUE, sheetName = "BPGA")
+  openxlsx::write.xlsx(casting_merge, output_filename, rowNames = FALSE, colNames = TRUE, sheetName = "BPGA")
   message("Final table saved as: ", output_filename)
 }
