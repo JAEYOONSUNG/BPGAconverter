@@ -60,6 +60,24 @@ run_BPGAconvert() # for generating reconstructed table
 run_BPGAplot() # for generating figure
 ```
 
+### Tested environment, install time and demo
+
+- **Tested on:** macOS 27.2 on an Apple M5 Pro (15 cores, 48 GB RAM), R 4.6.1, BPGAconverter 1.0.0.
+- **Typical install time:** about 2 minutes with `devtools::install_github("JAEYOONSUNG/BPGAconverter")`.
+- **Demo data:** 10 *Geobacillus* genomes with their BPGA results are bundled with the package (`inst/extdata/example`).
+- **Demo run:**
+
+```r
+library(BPGAconverter)
+file.copy(system.file("extdata", "example", package = "BPGAconverter"), ".", recursive = TRUE)
+setwd("example")
+run_BPGAconvert()
+run_BPGAplot()
+```
+
+- **Expected output:** `Table. comparative genomics 10.xlsx` and `combined_plot.pdf` in the working directory.
+- **Expected run time:** about 1 minute.
+
 ### BPGA
 **Caution:**
 - This package requires GenBank files annotated using **<mark>GeneMarkS-2+**</mark>. GenBank files from other annotation pipelines may cause unexpected errors due to differences in file structure.
